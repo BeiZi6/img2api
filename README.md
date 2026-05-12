@@ -10,6 +10,12 @@
 
 </div>
 
+![img2api screenshot](./public/screenshot.png)
+
+> **Live demo:** [img.xyucode.top](https://img.xyucode.top) — hosted instance, ¥0.08 per image at 1K / 2K / 4K.
+>
+> **API Relay / 中转站:** same operator also runs an OpenAI-compatible relay with **Claude Max (1.1× rate)** and **Codex (Pro account pool)**. Contact: WeChat `xyu_hit`.
+
 ---
 
 ## ✦ English
@@ -32,7 +38,7 @@ Point it at `api.openai.com`, an API gateway, or a self-hosted proxy (sub2api, n
 ### Quick start
 
 ```bash
-git clone https://github.com/xyushan/img2api.git
+git clone https://github.com/BeiZi6/img2api.git
 cd img2api
 npm install
 npm run dev
@@ -52,6 +58,26 @@ Vercel and Docker-style deploys both work out of the box (Next.js `output: "stan
 ### Tech stack
 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · shadcn/ui · Base UI · Sonner
+
+### Contact & API Relay
+
+Hosted demo + OpenAI-compatible relay operated by the author:
+
+- **Relay / 中转站** — Claude Max at **1.1× rate**, Codex via **Pro account pool**, plus the usual OpenAI-compatible endpoints.
+- **Live instance** — [img.xyucode.top](https://img.xyucode.top) (¥0.08 per image, 1K / 2K / 4K).
+- **Contact** — WeChat `xyu_hit`
+
+<p align="center">
+  <img src="./public/wechat-contact.jpg" alt="WeChat contact" width="220" />
+</p>
+
+### Sponsor
+
+If img2api saved you some time, a coffee is appreciated.
+
+<p align="center">
+  <img src="./public/wechat-pay.jpg" alt="WeChat Pay" width="220" />
+</p>
 
 ---
 
@@ -75,7 +101,7 @@ img2api 是一个极简的自部署 WebUI，把任何 **OpenAI 兼容** 的 `ima
 ### 快速开始
 
 ```bash
-git clone https://github.com/xyushan/img2api.git
+git clone https://github.com/BeiZi6/img2api.git
 cd img2api
 npm install
 npm run dev
@@ -96,10 +122,30 @@ Vercel、Docker 直接能跑（Next.js `output: "standalone"`）。
 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · shadcn/ui · Base UI · Sonner
 
+### 联系方式 & 中转站
+
+本项目作者同时运营 API 中转服务与 img2api 示例站：
+
+- **中转站** —— Claude Max **1.1 倍率**、Codex **Pro 号池**，以及常规 OpenAI 兼容接口
+- **在线示例** —— [img.xyucode.top](https://img.xyucode.top)（¥0.08 / 张，1K / 2K / 4K 同价）
+- **联系方式** —— 微信号 `xyu_hit`
+
+<p align="center">
+  <img src="./public/wechat-contact.jpg" alt="微信联系" width="220" />
+</p>
+
+### 赞助
+
+如果 img2api 帮你省下了一些时间，欢迎请作者喝杯咖啡。
+
+<p align="center">
+  <img src="./public/wechat-pay.jpg" alt="微信赞助" width="220" />
+</p>
+
 ---
 
 <div align="center">
 
-MIT License · PR & issue welcome
+AGPL-3.0 License · PR & Issue welcome
 
 </div>

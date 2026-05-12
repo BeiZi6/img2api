@@ -66,7 +66,7 @@ export default async function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{var s=localStorage.getItem('img2api.theme');var t=s||'dark';if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');}catch(e){document.documentElement.dataset.theme='dark';document.documentElement.classList.add('dark');}",
+              "try{var s=localStorage.getItem('img2api.theme');var t=s||'light';if(t!=='light'&&t!=='dark')t='light';document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');}catch(e){document.documentElement.dataset.theme='light';document.documentElement.classList.remove('dark');}",
           }}
         />
       </head>

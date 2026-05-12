@@ -90,7 +90,7 @@ const MAX_UPLOADS = 6
 const MAX_FILE_SIZE = 10 * 1024 * 1024
 const ACCEPTED_TYPES = new Set(["image/jpeg", "image/jpg", "image/png", "image/webp"])
 const DEFAULT_ENDPOINT = "https://api.openai.com/v1"
-const PROJECT_HOMEPAGE = "https://github.com/xyushan/img2api"
+const PROJECT_HOMEPAGE = "https://github.com/BeiZi6/img2api"
 const THEME_STORAGE_KEY = "img2api.theme"
 
 function toRoman(n: number): string {
@@ -1105,7 +1105,7 @@ export function ImageStudio({ initialLocale = DEFAULT_LOCALE }: { initialLocale?
   const [result, setResult] = useState<StudioResponse | null>(null)
   const [selectedImageIndex, setSelectedImageIndex] = useState(0)
   const [activeSource, setActiveSource] = useState<ActiveSource | null>(null)
-  const [theme, setTheme] = useState<"light" | "dark">("dark")
+  const [theme, setTheme] = useState<"light" | "dark">("light")
   const locale = localeOverride ?? browserLocale
   const text = studioMessages[locale]
   const workflow = getWorkflowCopy(locale)
@@ -1149,7 +1149,7 @@ export function ImageStudio({ initialLocale = DEFAULT_LOCALE }: { initialLocale?
   useEffect(() => {
     if (typeof window === "undefined") return
     const stored = window.localStorage.getItem(THEME_STORAGE_KEY)
-    const initial: "light" | "dark" = stored === "light" ? "light" : "dark"
+    const initial: "light" | "dark" = stored === "dark" ? "dark" : "light"
     setTheme(initial)
     document.documentElement.dataset.theme = initial
     document.documentElement.classList.toggle("dark", initial === "dark")

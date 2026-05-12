@@ -2,7 +2,7 @@
   "name": "img2api",
   "version": "0.1.0",
   "description": "Self-hosted, OpenAI-compatible image generation WebUI with serif typography, dual themes, and concurrent generation.",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
